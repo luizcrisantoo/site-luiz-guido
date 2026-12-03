@@ -1,0 +1,9 @@
+/* Paleta do Dr. Guido: azul-marinho e dourado das artes */
+:root {
+  --brand: #1f3550; --brand-strong: #192b42; --brand-deep: #122032; --gold: #f1e1b8; --accent: #d4a94a; --wine: #0b1420; --wine-deep: #070d16;
+  --bg-1: #f9fafb; --bg-2: #eff2f5; --bg-3: #dfe4ea; --bg-4: #192b42; --bg-5: #16263a; --bg-6: #122032; --bg-7: #0d1724;
+  --text: #18202b; --text-muted: #4a5462; --text-on-dark: #fbf8f6; --text-on-dark-muted: #dbe1e8; --line: #e2e6eb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
